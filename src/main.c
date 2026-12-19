@@ -53,7 +53,7 @@
 #include <X11/Xft/Xft.h>
 #include <fontconfig/fontconfig.h>
 
-#include <yk/window.h>
+#include <Yk/window.h>
 #include <vterm.h>
 
 #define DEFAULT_ROWS 24
